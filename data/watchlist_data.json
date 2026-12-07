@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T05:24:28.677312+00:00",
+  "generated_at": "2026-12-07T17:22:39.512262+00:00",
   "stocks": [
     {
       "code": "9107",
       "name": "川崎船",
-      "price": 3248.0,
-      "change_pct": -1.4264036418816388,
+      "price": 3251.0,
+      "change_pct": -1.3353566009104705,
       "history": [
         {
           "date": "2026-06-08",
@@ -863,32 +863,39 @@
         },
         {
           "date": "2026-12-07",
-          "close": 3248.0,
-          "ma5": 3253.4,
-          "ma25": 3156.78,
-          "ma75": 3271.164091796875
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "川崎船",
-        "per": 10.792132,
-        "forward_per": 9.295138,
-        "pbr": 1.0922376,
+        "per": 10.8021,
+        "forward_per": 9.303723,
+        "pbr": 1.0932465,
         "dividend_yield": 3.68,
-        "market_cap": 1909235253248.0,
+        "market_cap": 1910998827008.0,
         "eps": 300.96,
         "roe": 0.109680004,
         "week52_high": 3610.0,
         "week52_low": 2069.0,
-        "avg_volume": 3708015.0
+        "avg_volume": 3704898.0
       },
-      "signals": []
+      "signals": [
+        {
+          "pair": "5x25",
+          "kind": "デッドクロス",
+          "status": "発生",
+          "text": "5x25 デッドクロス発生（直近）"
+        }
+      ]
     },
     {
       "code": "9432",
       "name": "NTT",
-      "price": 173.8000030517578,
-      "change_pct": 0.5787036934834286,
+      "price": 173.2,
+      "change_pct": 0.2314797113298472,
       "history": [
         {
           "date": "2026-06-08",
@@ -1746,39 +1753,39 @@
         },
         {
           "date": "2026-12-07",
-          "close": 173.8000030517578,
-          "ma5": 170.64000244140624,
-          "ma25": 168.1759991455078,
-          "ma75": 169.86146016438803
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "NTT",
-        "per": 15.139374,
-        "forward_per": 11.945017,
-        "pbr": 1.4192389,
+        "per": 15.087109,
+        "forward_per": 11.90378,
+        "pbr": 1.4143393,
         "dividend_yield": 3.11,
-        "market_cap": 14005570633728.0,
+        "market_cap": 13957219745792.0,
         "eps": 11.48,
         "roe": 0.09751,
         "week52_high": 181.3,
         "week52_low": 142.6,
-        "avg_volume": 197808576.0
+        "avg_volume": 197294331.0
       },
       "signals": [
         {
-          "pair": "25x75",
-          "kind": "ゴールデンクロス",
-          "status": "接近",
-          "text": "25x75 ゴールデンクロス接近"
+          "pair": "5x25",
+          "kind": "デッドクロス",
+          "status": "発生",
+          "text": "5x25 デッドクロス発生（直近）"
         }
       ]
     },
     {
       "code": "9434",
       "name": "ソフトバンク",
-      "price": 240.39999389648438,
-      "change_pct": 0.25020468602623913,
+      "price": 240.8,
+      "change_pct": 0.41701290054878026,
       "history": [
         {
           "date": "2026-06-08",
@@ -2636,45 +2643,32 @@
         },
         {
           "date": "2026-12-07",
-          "close": 240.39999389648438,
-          "ma5": 237.63999938964844,
-          "ma25": 238.25999938964844,
-          "ma75": 238.33794372558594
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "ソフトバンク",
-        "per": 20.688467,
-        "forward_per": 20.742018,
-        "pbr": 3.6936882,
+        "per": 20.722893,
+        "forward_per": 20.776531,
+        "pbr": 3.699834,
         "dividend_yield": 3.61,
-        "market_cap": 11519491309568.0,
+        "market_cap": 11538659278848.0,
         "eps": 11.62,
         "roe": 0.14992,
         "week52_high": 252.9,
         "week52_low": 202.6,
-        "avg_volume": 82871477.0
+        "avg_volume": 83408158.0
       },
-      "signals": [
-        {
-          "pair": "5x25",
-          "kind": "ゴールデンクロス",
-          "status": "接近",
-          "text": "5x25 ゴールデンクロス接近"
-        },
-        {
-          "pair": "25x75",
-          "kind": "ゴールデンクロス",
-          "status": "接近",
-          "text": "25x75 ゴールデンクロス接近"
-        }
-      ]
+      "signals": []
     },
     {
       "code": "9984",
       "name": "ソフトバンクグループ",
-      "price": 3089.0,
-      "change_pct": -2.1849271690943635,
+      "price": 3127.0,
+      "change_pct": -0.9816339455351488,
       "history": [
         {
           "date": "2026-06-08",
@@ -3532,32 +3526,32 @@
         },
         {
           "date": "2026-12-07",
-          "close": 3089.0,
-          "ma5": 3207.4,
-          "ma25": 3464.4,
-          "ma75": 4877.621022135417
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "ソフトバンクグループ",
-        "per": 13.704526,
-        "forward_per": 10.460902,
-        "pbr": 1.0737072,
+        "per": 13.873115,
+        "forward_per": 10.589589,
+        "pbr": 1.0869157,
         "dividend_yield": 0.35,
-        "market_cap": 17605156929536.0,
+        "market_cap": 17821731913728.0,
         "eps": 225.4,
         "roe": 0.09764,
         "week52_high": 9074.0,
         "week52_low": 2652.0,
-        "avg_volume": 69192811.0
+        "avg_volume": 68943744.0
       },
       "signals": []
     },
     {
       "code": "5071",
       "name": "ヴィス",
-      "price": 1281.0,
-      "change_pct": 0.3918495297805642,
+      "price": 1278.0,
+      "change_pct": 0.1567398119122257,
       "history": [
         {
           "date": "2026-06-08",
@@ -4415,32 +4409,32 @@
         },
         {
           "date": "2026-12-07",
-          "close": 1281.0,
-          "ma5": 1274.4,
-          "ma25": 1305.8,
-          "ma75": 1359.2533333333333
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "ヴィス",
-        "per": 8.326834,
-        "forward_per": 19.034174,
-        "pbr": 1.3753667,
+        "per": 8.307332,
+        "forward_per": 18.989597,
+        "pbr": 1.3721457,
         "dividend_yield": 4.61,
-        "market_cap": 10822755328.0,
+        "market_cap": 10797409280.0,
         "eps": 153.84,
         "roe": 0.17528999,
         "week52_high": 1688.0,
         "week52_low": 1255.0,
-        "avg_volume": 33510.0
+        "avg_volume": 34053.0
       },
       "signals": []
     },
     {
       "code": "3611",
       "name": "マツオカ",
-      "price": 2109.0,
-      "change_pct": -0.09474182851729039,
+      "price": 2114.0,
+      "change_pct": 0.14211274277593558,
       "history": [
         {
           "date": "2026-06-08",
@@ -5298,32 +5292,32 @@
         },
         {
           "date": "2026-12-07",
-          "close": 2109.0,
-          "ma5": 2110.4,
-          "ma25": 2169.8,
-          "ma75": 2329.0266666666666
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "マツオカ",
-        "per": 7.6741138,
+        "per": 7.6923075,
         "forward_per": null,
-        "pbr": 0.5299706,
+        "pbr": 0.53122705,
         "dividend_yield": 5.46,
-        "market_cap": 22141095936.0,
+        "market_cap": 22193588224.0,
         "eps": 274.82,
         "roe": 0.08315,
         "week52_high": 2730.0,
         "week52_low": 2011.0,
-        "avg_volume": 30400.0
+        "avg_volume": 30331.0
       },
       "signals": []
     },
     {
       "code": "4194",
       "name": "ビジョナル",
-      "price": 10085.0,
-      "change_pct": 0.8903561424569828,
+      "price": 10150.0,
+      "change_pct": 1.5406162464985995,
       "history": [
         {
           "date": "2026-06-08",
@@ -6181,24 +6175,24 @@
         },
         {
           "date": "2026-12-07",
-          "close": 10085.0,
-          "ma5": 9986.4,
-          "ma25": 10002.48,
-          "ma75": 9420.813333333334
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "ビジョナル",
-        "per": 22.459524,
-        "forward_per": 23.319536,
-        "pbr": 4.72853,
+        "per": 22.60428,
+        "forward_per": 23.469835,
+        "pbr": 4.7590065,
         "dividend_yield": 0.0,
-        "market_cap": 408457871360.0,
+        "market_cap": 411090452480.0,
         "eps": 449.03,
         "roe": 0.24233,
         "week52_high": 11230.0,
         "week52_low": 6280.0,
-        "avg_volume": 209616.0
+        "avg_volume": 209715.0
       },
       "signals": [
         {
@@ -6206,14 +6200,20 @@
           "kind": "デッドクロス",
           "status": "発生",
           "text": "5x25 デッドクロス発生（直近）"
+        },
+        {
+          "pair": "25x75",
+          "kind": "デッドクロス",
+          "status": "発生",
+          "text": "25x75 デッドクロス発生（直近）"
         }
       ]
     },
     {
       "code": "4776",
       "name": "CYBOZU",
-      "price": 2656.0,
-      "change_pct": 2.3901310717039324,
+      "price": 2677.0,
+      "change_pct": 3.199691595990748,
       "history": [
         {
           "date": "2026-06-08",
@@ -7071,32 +7071,32 @@
         },
         {
           "date": "2026-12-07",
-          "close": 2656.0,
-          "ma5": 2623.4,
-          "ma25": 2896.16,
-          "ma75": 3011.12
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "CYBOZU",
-        "per": 15.677016,
-        "forward_per": 42.564102,
-        "pbr": 6.340552,
+        "per": 15.800968,
+        "forward_per": 42.90064,
+        "pbr": 6.390684,
         "dividend_yield": 1.93,
-        "market_cap": 119677968384.0,
+        "market_cap": 120624218112.0,
         "eps": 169.42,
         "roe": 0.44367,
         "week52_high": 3390.0,
         "week52_low": 1948.0,
-        "avg_volume": 212954.0
+        "avg_volume": 211753.0
       },
       "signals": []
     },
     {
       "code": "4980",
       "name": "デクセリアルズ",
-      "price": 1911.0,
-      "change_pct": -1.8741976893453145,
+      "price": 1907.0,
+      "change_pct": -2.079589216944801,
       "history": [
         {
           "date": "2026-06-08",
@@ -7954,32 +7954,32 @@
         },
         {
           "date": "2026-12-07",
-          "close": 1911.0,
-          "ma5": 2010.2,
-          "ma25": 2177.54,
-          "ma75": 2784.085849609375
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "デクセリアルズ",
-        "per": 12.224923,
-        "forward_per": 12.491012,
-        "pbr": 2.7100425,
+        "per": 12.199334,
+        "forward_per": 12.464867,
+        "pbr": 2.7043698,
         "dividend_yield": 3.28,
-        "market_cap": 320516685824.0,
+        "market_cap": 319845793792.0,
         "eps": 156.32,
         "roe": 0.24595,
         "week52_high": 5228.0,
         "week52_low": 1794.5,
-        "avg_volume": 2289098.0
+        "avg_volume": 2312463.0
       },
       "signals": []
     },
     {
       "code": "6149",
       "name": "小田原エン",
-      "price": 2035.0,
-      "change_pct": -0.44031311154598823,
+      "price": 2020.0,
+      "change_pct": -1.1741682974559686,
       "history": [
         {
           "date": "2026-06-08",
@@ -8837,32 +8837,39 @@
         },
         {
           "date": "2026-12-07",
-          "close": 2035.0,
-          "ma5": 2030.2,
-          "ma25": 2011.52,
-          "ma75": 2121.0
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "小田原エン",
-        "per": 5.5687823,
-        "forward_per": 11.00595,
-        "pbr": 0.5991209,
+        "per": 5.5277348,
+        "forward_per": 10.924825,
+        "pbr": 0.5947048,
         "dividend_yield": 3.41,
-        "market_cap": 11670277120.0,
+        "market_cap": 11584256000.0,
         "eps": 365.43,
         "roe": 0.11302,
         "week52_high": 2416.0,
         "week52_low": 1835.0,
-        "avg_volume": 13055.0
+        "avg_volume": 13084.0
       },
-      "signals": []
+      "signals": [
+        {
+          "pair": "5x25",
+          "kind": "デッドクロス",
+          "status": "発生",
+          "text": "5x25 デッドクロス発生（直近）"
+        }
+      ]
     },
     {
       "code": "6965",
       "name": "浜松ホトニク",
-      "price": 2233.5,
-      "change_pct": 3.259361997226075,
+      "price": 2202.5,
+      "change_pct": 1.826167360147943,
       "history": [
         {
           "date": "2026-06-08",
@@ -9720,32 +9727,39 @@
         },
         {
           "date": "2026-12-07",
-          "close": 2234.5,
-          "ma5": 2179.3,
-          "ma25": 2068.08,
-          "ma75": 2212.0784114583334
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "浜松ホトニク",
-        "per": 33.18722,
-        "forward_per": 26.482098,
-        "pbr": 1.9977835,
+        "per": 32.726597,
+        "forward_per": 26.114538,
+        "pbr": 1.9700551,
         "dividend_yield": 1.85,
-        "market_cap": 643693936640.0,
+        "market_cap": 634759741440.0,
         "eps": 67.3,
         "roe": 0.061890002,
         "week52_high": 3100.0,
         "week52_low": 1619.5,
-        "avg_volume": 2418962.0
+        "avg_volume": 2429244.0
       },
-      "signals": []
+      "signals": [
+        {
+          "pair": "5x25",
+          "kind": "デッドクロス",
+          "status": "発生",
+          "text": "5x25 デッドクロス発生（直近）"
+        }
+      ]
     },
     {
       "code": "8136",
       "name": "サンリオ",
-      "price": 1012.5,
-      "change_pct": -0.7352941176470588,
+      "price": 1017.5,
+      "change_pct": -0.24509803921568626,
       "history": [
         {
           "date": "2026-06-08",
@@ -10603,24 +10617,24 @@
         },
         {
           "date": "2026-12-07",
-          "close": 1012.5,
-          "ma5": 1023.8,
-          "ma25": 1099.54,
-          "ma75": 1188.9508203125
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "サンリオ",
-        "per": 22.087696,
-        "forward_per": 7.718991,
-        "pbr": 6.877696,
+        "per": 22.196772,
+        "forward_per": 7.757109,
+        "pbr": 6.91166,
         "dividend_yield": 1.57,
-        "market_cap": 1228628688896.0,
+        "market_cap": 1234696011776.0,
         "eps": 45.84,
         "roe": 0.3493,
         "week52_high": 1470.0,
         "week52_low": 818.8,
-        "avg_volume": 13968984.0
+        "avg_volume": 13923641.0
       },
       "signals": []
     },
@@ -11486,45 +11500,32 @@
         },
         {
           "date": "2026-12-07",
-          "close": 2044.0,
-          "ma5": 2013.2,
-          "ma25": 2008.44,
-          "ma75": 2013.04
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "オープンアップG",
-        "per": 14.953545,
+        "per": 15.082644,
         "forward_per": 13.351624,
         "pbr": 2.214813,
         "dividend_yield": 4.9,
         "market_cap": 173658603520.0,
-        "eps": 136.69,
+        "eps": 135.52,
         "roe": 0.15155,
         "week52_high": 2106.0,
         "week52_low": 1706.0,
-        "avg_volume": 167252.0
+        "avg_volume": 168265.0
       },
-      "signals": [
-        {
-          "pair": "5x25",
-          "kind": "ゴールデンクロス",
-          "status": "発生",
-          "text": "5x25 ゴールデンクロス発生（直近）"
-        },
-        {
-          "pair": "25x75",
-          "kind": "ゴールデンクロス",
-          "status": "接近",
-          "text": "25x75 ゴールデンクロス接近"
-        }
-      ]
+      "signals": []
     },
     {
       "code": "2317",
       "name": "システナ",
-      "price": 469.0,
-      "change_pct": 0.2136752136752137,
+      "price": 468.0,
+      "change_pct": 0.0,
       "history": [
         {
           "date": "2026-06-08",
@@ -12382,26 +12383,39 @@
         },
         {
           "date": "2026-12-07",
-          "close": 469.0,
-          "ma5": 458.4,
-          "ma25": 449.64,
-          "ma75": 439.69976806640625
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "システナ",
-        "per": 15.032051,
-        "forward_per": 18.61111,
-        "pbr": 3.9405475,
+        "per": 15.0,
+        "forward_per": 18.571428,
+        "pbr": 3.9321454,
         "dividend_yield": 3.85,
-        "market_cap": 166211452928.0,
+        "market_cap": 165857050624.0,
         "eps": 31.2,
         "roe": 0.28171,
         "week52_high": 547.0,
         "week52_low": 385.0,
-        "avg_volume": 1266832.0
+        "avg_volume": 1270643.0
       },
-      "signals": []
+      "signals": [
+        {
+          "pair": "5x25",
+          "kind": "デッドクロス",
+          "status": "発生",
+          "text": "5x25 デッドクロス発生（直近）"
+        },
+        {
+          "pair": "25x75",
+          "kind": "デッドクロス",
+          "status": "発生",
+          "text": "25x75 デッドクロス発生（直近）"
+        }
+      ]
     },
     {
       "code": "3452",
@@ -13265,10 +13279,10 @@
         },
         {
           "date": "2026-12-07",
-          "close": 1288.0,
-          "ma5": 1314.6,
-          "ma25": 1334.8,
-          "ma75": 1402.0666666666666
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
@@ -13282,15 +13296,15 @@
         "roe": 0.22599001,
         "week52_high": 1670.0,
         "week52_low": 1285.0,
-        "avg_volume": 71798.0
+        "avg_volume": 72539.0
       },
       "signals": []
     },
     {
       "code": "3989",
       "name": "シェアリングT",
-      "price": 1533.0,
-      "change_pct": 0.0,
+      "price": 1532.0,
+      "change_pct": -0.06523157208088715,
       "history": [
         {
           "date": "2026-06-08",
@@ -14148,39 +14162,32 @@
         },
         {
           "date": "2026-12-07",
-          "close": 1533.0,
-          "ma5": 1533.4,
-          "ma25": 1536.44,
-          "ma75": 1539.44
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "シェアリングT",
-        "per": 14.719155,
-        "forward_per": 25.380795,
-        "pbr": 5.981832,
+        "per": 14.709554,
+        "forward_per": 25.364237,
+        "pbr": 5.97793,
         "dividend_yield": 1.8,
-        "market_cap": 36686635008.0,
+        "market_cap": 36662702080.0,
         "eps": 104.15,
         "roe": 0.44546002,
         "week52_high": 1627.0,
         "week52_low": 946.0,
-        "avg_volume": 319377.0
+        "avg_volume": 323022.0
       },
-      "signals": [
-        {
-          "pair": "25x75",
-          "kind": "ゴールデンクロス",
-          "status": "接近",
-          "text": "25x75 ゴールデンクロス接近"
-        }
-      ]
+      "signals": []
     },
     {
       "code": "4042",
       "name": "東ソー",
-      "price": 2474.0,
-      "change_pct": -0.2620439427534771,
+      "price": 2480.0,
+      "change_pct": -0.020157226365652085,
       "history": [
         {
           "date": "2026-06-08",
@@ -15038,39 +15045,39 @@
         },
         {
           "date": "2026-12-07",
-          "close": 2474.0,
-          "ma5": 2503.8,
-          "ma25": 2471.54,
-          "ma75": 2552.1080013020833
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "東ソー",
-        "per": 12.616012,
-        "forward_per": 11.203695,
-        "pbr": 0.8923741,
+        "per": 12.646608,
+        "forward_per": 11.230866,
+        "pbr": 0.8945383,
         "dividend_yield": 4.03,
-        "market_cap": 761971474432.0,
+        "market_cap": 763819458560.0,
         "eps": 196.1,
         "roe": 0.083459996,
         "week52_high": 3086.0,
         "week52_low": 2216.5,
-        "avg_volume": 1330566.0
+        "avg_volume": 1336870.0
       },
       "signals": [
         {
           "pair": "5x25",
           "kind": "デッドクロス",
-          "status": "接近",
-          "text": "5x25 デッドクロス接近"
+          "status": "発生",
+          "text": "5x25 デッドクロス発生（直近）"
         }
       ]
     },
     {
       "code": "4063",
       "name": "信越化",
-      "price": 5700.0,
-      "change_pct": -4.201680672268908,
+      "price": 5707.0,
+      "change_pct": -4.084033613445378,
       "history": [
         {
           "date": "2026-06-08",
@@ -15928,32 +15935,39 @@
         },
         {
           "date": "2026-12-07",
-          "close": 5700.0,
-          "ma5": 6000.2,
-          "ma25": 5702.36,
-          "ma75": 5860.89486328125
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "信越化",
-        "per": 21.003757,
-        "forward_per": 17.286871,
-        "pbr": 2.2935402,
+        "per": 21.75753,
+        "forward_per": 17.3081,
+        "pbr": 2.296357,
         "dividend_yield": 1.94,
-        "market_cap": 10352596090880.0,
-        "eps": 271.38,
+        "market_cap": 10365309026304.0,
+        "eps": 262.3,
         "roe": 0.11748999,
         "week52_high": 7930.0,
         "week52_low": 4610.0,
-        "avg_volume": 6553213.0
+        "avg_volume": 6568674.0
       },
-      "signals": []
+      "signals": [
+        {
+          "pair": "5x25",
+          "kind": "デッドクロス",
+          "status": "発生",
+          "text": "5x25 デッドクロス発生（直近）"
+        }
+      ]
     },
     {
       "code": "4684",
       "name": "オービック",
-      "price": 6846.0,
-      "change_pct": 2.454354983537863,
+      "price": 6889.0,
+      "change_pct": 3.0978748877581563,
       "history": [
         {
           "date": "2026-06-08",
@@ -16811,32 +16825,45 @@
         },
         {
           "date": "2026-12-07",
-          "close": 6846.0,
-          "ma5": 6600.8,
-          "ma25": 6295.76,
-          "ma75": 5525.280735677084
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "オービック",
-        "per": 36.199238,
-        "forward_per": 42.78215,
-        "pbr": 5.6480536,
+        "per": 36.42661,
+        "forward_per": 43.05087,
+        "pbr": 5.6835294,
         "dividend_yield": 1.59,
-        "market_cap": 2925895090176.0,
+        "market_cap": 2944272957440.0,
         "eps": 189.12,
         "roe": 0.16341999,
         "week52_high": 6891.0,
         "week52_low": 3643.0,
-        "avg_volume": 1893555.0
+        "avg_volume": 1892686.0
       },
-      "signals": []
+      "signals": [
+        {
+          "pair": "5x25",
+          "kind": "デッドクロス",
+          "status": "発生",
+          "text": "5x25 デッドクロス発生（直近）"
+        },
+        {
+          "pair": "25x75",
+          "kind": "デッドクロス",
+          "status": "発生",
+          "text": "25x75 デッドクロス発生（直近）"
+        }
+      ]
     },
     {
       "code": "4755",
       "name": "楽天グループ",
-      "price": 509.20001220703125,
-      "change_pct": -2.189774090188065,
+      "price": 511.5,
+      "change_pct": -1.7479784887994738,
       "history": [
         {
           "date": "2026-06-08",
@@ -17694,32 +17721,32 @@
         },
         {
           "date": "2026-12-07",
-          "close": 509.20001220703125,
-          "ma5": 530.5800048828125,
-          "ma25": 591.7959985351563,
-          "ma75": 663.7199991861979
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "楽天グループ",
         "per": null,
-        "forward_per": -66.91196,
-        "pbr": 1.4614755,
+        "forward_per": -67.21419,
+        "pbr": 1.4680768,
         "dividend_yield": 0.0,
-        "market_cap": 1111067066368.0,
-        "eps": -47.06,
+        "market_cap": 1116085551104.0,
+        "eps": -46.09,
         "roe": -0.02728,
         "week52_high": 1058.5,
         "week52_low": 508.8,
-        "avg_volume": 21430994.0
+        "avg_volume": 21592691.0
       },
       "signals": []
     },
     {
       "code": "5218",
       "name": "オハラ",
-      "price": 1613.0,
-      "change_pct": -2.772754671488849,
+      "price": 1605.0,
+      "change_pct": -3.25497287522604,
       "history": [
         {
           "date": "2026-06-08",
@@ -18577,32 +18604,39 @@
         },
         {
           "date": "2026-12-07",
-          "close": 1613.0,
-          "ma5": 1655.2,
-          "ma25": 1536.08,
-          "ma75": 1592.5176253255208
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "オハラ",
-        "per": 27.417984,
-        "forward_per": 19.646772,
-        "pbr": 0.7165061,
+        "per": 27.281998,
+        "forward_per": 19.54933,
+        "pbr": 0.7129525,
         "dividend_yield": 1.51,
-        "market_cap": 38283640832.0,
+        "market_cap": 38093762560.0,
         "eps": 58.83,
         "roe": 0.0352,
         "week52_high": 1835.0,
         "week52_low": 1019.0,
-        "avg_volume": 94377.0
+        "avg_volume": 93756.0
       },
-      "signals": []
+      "signals": [
+        {
+          "pair": "5x25",
+          "kind": "デッドクロス",
+          "status": "発生",
+          "text": "5x25 デッドクロス発生（直近）"
+        }
+      ]
     },
     {
       "code": "5698",
       "name": "エンビプロHD",
-      "price": 594.0,
-      "change_pct": 0.16863406408094433,
+      "price": 589.0,
+      "change_pct": -0.6745362563237773,
       "history": [
         {
           "date": "2026-06-08",
@@ -19460,39 +19494,32 @@
         },
         {
           "date": "2026-12-07",
-          "close": 594.0,
-          "ma5": 601.8,
-          "ma25": 613.6,
-          "ma75": 688.3733333333333
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "エンビプロHD",
-        "per": 6.2362204,
-        "forward_per": 11.207547,
-        "pbr": 0.88877183,
+        "per": 6.1837273,
+        "forward_per": 11.113208,
+        "pbr": 0.8812906,
         "dividend_yield": 3.71,
-        "market_cap": 16932395008.0,
+        "market_cap": 16789866496.0,
         "eps": 95.25,
         "roe": 0.15384,
         "week52_high": 1253.0,
         "week52_low": 533.0,
-        "avg_volume": 122067.0
+        "avg_volume": 122596.0
       },
-      "signals": [
-        {
-          "pair": "5x25",
-          "kind": "ゴールデンクロス",
-          "status": "接近",
-          "text": "5x25 ゴールデンクロス接近"
-        }
-      ]
+      "signals": []
     },
     {
       "code": "6770",
       "name": "アルプスアルパイン",
-      "price": 1908.5,
-      "change_pct": 0.2626740215392698,
+      "price": 1906.5,
+      "change_pct": 0.15760441292356187,
       "history": [
         {
           "date": "2026-06-08",
@@ -20350,39 +20377,39 @@
         },
         {
           "date": "2026-12-07",
-          "close": 1908.5,
-          "ma5": 1929.5,
-          "ma25": 1926.38,
-          "ma75": 2087.025372721354
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "アルプスアルパイン",
-        "per": 22.511206,
-        "forward_per": 17.834782,
-        "pbr": 0.83706367,
+        "per": 22.487616,
+        "forward_per": 17.816092,
+        "pbr": 0.83618647,
         "dividend_yield": 3.37,
-        "market_cap": 354401026048.0,
+        "market_cap": 354029633536.0,
         "eps": 84.78,
         "roe": 0.03918,
         "week52_high": 2395.5,
         "week52_low": 1764.5,
-        "avg_volume": 2050791.0
+        "avg_volume": 2054048.0
       },
       "signals": [
         {
           "pair": "5x25",
           "kind": "デッドクロス",
-          "status": "接近",
-          "text": "5x25 デッドクロス接近"
+          "status": "発生",
+          "text": "5x25 デッドクロス発生（直近）"
         }
       ]
     },
     {
       "code": "6785",
       "name": "鈴木",
-      "price": 3050.0,
-      "change_pct": -0.6514657980456027,
+      "price": 3040.0,
+      "change_pct": -0.9771986970684038,
       "history": [
         {
           "date": "2026-06-08",
@@ -21240,32 +21267,39 @@
         },
         {
           "date": "2026-12-07",
-          "close": 3050.0,
-          "ma5": 3079.0,
-          "ma25": 2936.96,
-          "ma75": 3103.346666666667
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "鈴木",
-        "per": 10.925242,
-        "forward_per": 15.388496,
-        "pbr": 1.2295595,
+        "per": 10.889421,
+        "forward_per": 15.338042,
+        "pbr": 1.2255282,
         "dividend_yield": 3.42,
-        "market_cap": 43795689472.0,
+        "market_cap": 43652096000.0,
         "eps": 279.17,
         "roe": 0.1387,
         "week52_high": 3625.0,
         "week52_low": 2299.0,
-        "avg_volume": 88428.0
+        "avg_volume": 88308.0
       },
-      "signals": []
+      "signals": [
+        {
+          "pair": "5x25",
+          "kind": "デッドクロス",
+          "status": "発生",
+          "text": "5x25 デッドクロス発生（直近）"
+        }
+      ]
     },
     {
       "code": "6817",
       "name": "スミダ",
-      "price": 1048.0,
-      "change_pct": -0.4748338081671415,
+      "price": 1049.0,
+      "change_pct": -0.3798670465337132,
       "history": [
         {
           "date": "2026-06-08",
@@ -22123,39 +22157,32 @@
         },
         {
           "date": "2026-12-07",
-          "close": 1048.0,
-          "ma5": 1048.6,
-          "ma25": 1044.4,
-          "ma75": 1159.3066666666666
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "スミダ",
-        "per": 15.567439,
-        "forward_per": 7.033557,
-        "pbr": 0.56237143,
+        "per": 15.262621,
+        "forward_per": 7.0402684,
+        "pbr": 0.56290805,
         "dividend_yield": 5.05,
-        "market_cap": 34693259264.0,
-        "eps": 67.32,
+        "market_cap": 34726363136.0,
+        "eps": 68.73,
         "roe": 0.03604,
         "week52_high": 1626.0,
         "week52_low": 957.0,
-        "avg_volume": 267386.0
+        "avg_volume": 269351.0
       },
-      "signals": [
-        {
-          "pair": "5x25",
-          "kind": "ゴールデンクロス",
-          "status": "発生",
-          "text": "5x25 ゴールデンクロス発生（直近）"
-        }
-      ]
+      "signals": []
     },
     {
       "code": "6853",
       "name": "共和電",
-      "price": 670.0,
-      "change_pct": 1.361573373676248,
+      "price": 665.0,
+      "change_pct": 0.6051437216338881,
       "history": [
         {
           "date": "2026-06-08",
@@ -23013,39 +23040,32 @@
         },
         {
           "date": "2026-12-07",
-          "close": 670.0,
-          "ma5": 658.2,
-          "ma25": 670.44,
-          "ma75": 735.2
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "共和電",
-        "per": 25.159595,
+        "per": 24.971838,
         "forward_per": null,
-        "pbr": 0.91952634,
+        "pbr": 0.91266423,
         "dividend_yield": 3.16,
-        "market_cap": 16665670656.0,
+        "market_cap": 16541300736.0,
         "eps": 26.63,
         "roe": 0.03918,
         "week52_high": 1012.0,
         "week52_low": 600.0,
-        "avg_volume": 31166.0
+        "avg_volume": 31491.0
       },
-      "signals": [
-        {
-          "pair": "5x25",
-          "kind": "ゴールデンクロス",
-          "status": "接近",
-          "text": "5x25 ゴールデンクロス接近"
-        }
-      ]
+      "signals": []
     },
     {
       "code": "6857",
       "name": "アドバンテス",
-      "price": 28090.0,
-      "change_pct": 0.44698730556052213,
+      "price": 27780.0,
+      "change_pct": -0.6615412122295726,
       "history": [
         {
           "date": "2026-06-08",
@@ -23903,39 +23923,32 @@
         },
         {
           "date": "2026-12-07",
-          "close": 28080.0,
-          "ma5": 28326.0,
-          "ma25": 28670.2,
-          "ma75": 32813.30283854167
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "アドバンテス",
-        "per": 33.46398,
-        "forward_per": 118.159256,
-        "pbr": 17.709404,
+        "per": 35.256493,
+        "forward_per": 116.855255,
+        "pbr": 17.513964,
         "dividend_yield": 0.35,
-        "market_cap": 20283897413632.0,
-        "eps": 839.41,
+        "market_cap": 20060045312000.0,
+        "eps": 787.94,
         "roe": 0.65352,
         "week52_high": 41990.0,
         "week52_low": 18460.0,
-        "avg_volume": 17670754.0
+        "avg_volume": 17811079.0
       },
-      "signals": [
-        {
-          "pair": "5x25",
-          "kind": "ゴールデンクロス",
-          "status": "接近",
-          "text": "5x25 ゴールデンクロス接近"
-        }
-      ]
+      "signals": []
     },
     {
       "code": "6963",
       "name": "ローム",
-      "price": 2930.5,
-      "change_pct": -2.7058432934926957,
+      "price": 2921.5,
+      "change_pct": -3.00464807436919,
       "history": [
         {
           "date": "2026-06-08",
@@ -24793,32 +24806,39 @@
         },
         {
           "date": "2026-12-07",
-          "close": 2930.5,
-          "ma5": 3032.1,
-          "ma25": 2971.4,
-          "ma75": 4073.4476041666667
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "ローム",
         "per": null,
-        "forward_per": 33.743813,
-        "pbr": 1.4831316,
+        "forward_per": 33.62297,
+        "pbr": 1.4778204,
         "dividend_yield": 1.66,
-        "market_cap": 1131949195264.0,
-        "eps": -398.84,
+        "market_cap": 1127895531520.0,
+        "eps": -409.93,
         "roe": -0.18357,
         "week52_high": 6099.0,
         "week52_low": 2028.0,
-        "avg_volume": 4569308.0
+        "avg_volume": 4581441.0
       },
-      "signals": []
+      "signals": [
+        {
+          "pair": "5x25",
+          "kind": "デッドクロス",
+          "status": "発生",
+          "text": "5x25 デッドクロス発生（直近）"
+        }
+      ]
     },
     {
       "code": "7203",
       "name": "トヨタ自",
-      "price": 3507.0,
-      "change_pct": 1.3290956370991043,
+      "price": 3484.0,
+      "change_pct": 0.6645478185495521,
       "history": [
         {
           "date": "2026-06-08",
@@ -25676,32 +25696,45 @@
         },
         {
           "date": "2026-12-07",
-          "close": 3507.0,
-          "ma5": 3456.0,
-          "ma25": 3371.04,
-          "ma75": 3125.56068359375
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "トヨタ自",
-        "per": 10.1608,
-        "forward_per": 10.81673,
-        "pbr": 1.1030599,
+        "per": 10.094162,
+        "forward_per": 10.74579,
+        "pbr": 1.0958257,
         "dividend_yield": 2.88,
-        "market_cap": 41158323470336.0,
+        "market_cap": 40888394842112.0,
         "eps": 345.15,
         "roe": 0.115839995,
         "week52_high": 4000.0,
         "week52_low": 2686.0,
-        "avg_volume": 25229154.0
+        "avg_volume": 25441056.0
       },
-      "signals": []
+      "signals": [
+        {
+          "pair": "5x25",
+          "kind": "デッドクロス",
+          "status": "発生",
+          "text": "5x25 デッドクロス発生（直近）"
+        },
+        {
+          "pair": "25x75",
+          "kind": "デッドクロス",
+          "status": "発生",
+          "text": "25x75 デッドクロス発生（直近）"
+        }
+      ]
     },
     {
       "code": "7956",
       "name": "ピジョン",
-      "price": 2423.5,
-      "change_pct": 0.7064201121961355,
+      "price": 2430.0,
+      "change_pct": 0.9765219198005403,
       "history": [
         {
           "date": "2026-06-08",
@@ -26559,26 +26592,39 @@
         },
         {
           "date": "2026-12-07",
-          "close": 2423.5,
-          "ma5": 2394.7,
-          "ma25": 2315.26,
-          "ma75": 2151.72
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "ピジョン",
-        "per": 28.023819,
-        "forward_per": 33.861954,
-        "pbr": 3.49127,
+        "per": 28.098982,
+        "forward_per": 33.952774,
+        "pbr": 3.500634,
         "dividend_yield": 3.18,
-        "market_cap": 289492762624.0,
+        "market_cap": 290269200384.0,
         "eps": 86.48,
         "roe": 0.12810001,
         "week52_high": 2478.5,
         "week52_low": 1567.0,
-        "avg_volume": 968871.0
+        "avg_volume": 975420.0
       },
-      "signals": []
+      "signals": [
+        {
+          "pair": "5x25",
+          "kind": "デッドクロス",
+          "status": "発生",
+          "text": "5x25 デッドクロス発生（直近）"
+        },
+        {
+          "pair": "25x75",
+          "kind": "デッドクロス",
+          "status": "発生",
+          "text": "25x75 デッドクロス発生（直近）"
+        }
+      ]
     },
     {
       "code": "8929",
@@ -27442,24 +27488,24 @@
         },
         {
           "date": "2026-12-07",
-          "close": 1152.0,
-          "ma5": 1152.6,
-          "ma25": 1194.76,
-          "ma75": 1295.2266666666667
+          "close": null,
+          "ma5": null,
+          "ma25": null,
+          "ma75": null
         }
       ],
       "fundamentals": {
         "name": "青山財産",
-        "per": 10.39336,
+        "per": 10.492759,
         "forward_per": 10.007818,
         "pbr": 2.2670784,
         "dividend_yield": 6.03,
         "market_cap": 27723153408.0,
-        "eps": 110.84,
+        "eps": 109.79,
         "roe": 0.14829999,
         "week52_high": 1775.0,
         "week52_low": 1118.0,
-        "avg_volume": 62840.0
+        "avg_volume": 62970.0
       },
       "signals": []
     }
