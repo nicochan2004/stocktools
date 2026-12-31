@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:04:41.065964+00:00",
+  "generated_at": "2026-12-31T04:29:17.401343+00:00",
   "stocks": [
     {
       "code": "9107",
@@ -881,13 +881,13 @@
         "per": 11.769006,
         "forward_per": 10.136508,
         "pbr": 1.1911039,
-        "dividend_yield": 3.56,
+        "dividend_yield": 3.39,
         "market_cap": 2082054078464.0,
         "eps": 300.96,
         "roe": 0.109680004,
         "week52_high": 3610.0,
         "week52_low": 2158.0,
-        "avg_volume": 3229588.0
+        "avg_volume": 3259332.0
       },
       "signals": [
         {
@@ -1778,13 +1778,13 @@
         "per": 16.332754,
         "forward_per": 12.886598,
         "pbr": 1.5311122,
-        "dividend_yield": 2.96,
+        "dividend_yield": 2.88,
         "market_cap": 15109576458240.0,
         "eps": 11.48,
         "roe": 0.09751,
         "week52_high": 187.9,
         "week52_low": 142.6,
-        "avg_volume": 186856618.0
+        "avg_volume": 186585762.0
       },
       "signals": []
     },
@@ -2665,16 +2665,16 @@
       ],
       "fundamentals": {
         "name": "ソフトバンク",
-        "per": 22.211704,
+        "per": 21.707317,
         "forward_per": 22.269197,
         "pbr": 3.9656446,
-        "dividend_yield": 3.45,
+        "dividend_yield": 3.37,
         "market_cap": 12367640395776.0,
-        "eps": 11.62,
+        "eps": 11.89,
         "roe": 0.14992,
         "week52_high": 258.8,
         "week52_low": 202.6,
-        "avg_volume": 76901413.0
+        "avg_volume": 76680316.0
       },
       "signals": []
     },
@@ -3564,7 +3564,7 @@
         "roe": 0.09764,
         "week52_high": 9074.0,
         "week52_low": 2652.0,
-        "avg_volume": 73797914.0
+        "avg_volume": 73654374.0
       },
       "signals": []
     },
@@ -4445,16 +4445,16 @@
       ],
       "fundamentals": {
         "name": "ヴィス",
-        "per": 8.853354,
+        "per": 8.847029,
         "forward_per": 20.237741,
         "pbr": 1.4623337,
-        "dividend_yield": 4.34,
+        "dividend_yield": 4.33,
         "market_cap": 11507097600.0,
-        "eps": 153.84,
+        "eps": 153.95,
         "roe": 0.17528999,
         "week52_high": 1688.0,
         "week52_low": 1255.0,
-        "avg_volume": 15709.0
+        "avg_volume": 15535.0
       },
       "signals": []
     },
@@ -5338,13 +5338,13 @@
         "per": 8.219926,
         "forward_per": null,
         "pbr": 0.56766367,
-        "dividend_yield": 5.14,
+        "dividend_yield": 5.09,
         "market_cap": 23715854336.0,
         "eps": 274.82,
         "roe": 0.08315,
         "week52_high": 2730.0,
         "week52_low": 2011.0,
-        "avg_volume": 31588.0
+        "avg_volume": 31779.0
       },
       "signals": []
     },
@@ -6225,16 +6225,16 @@
       ],
       "fundamentals": {
         "name": "ビジョナル",
-        "per": 21.653341,
+        "per": 21.51963,
         "forward_per": 22.482485,
         "pbr": 4.2976694,
         "dividend_yield": 0.0,
         "market_cap": 393796321280.0,
-        "eps": 449.03,
+        "eps": 451.82,
         "roe": 0.22559,
         "week52_high": 10650.0,
         "week52_low": 6280.0,
-        "avg_volume": 172540.0
+        "avg_volume": 171817.0
       },
       "signals": []
     },
@@ -7115,16 +7115,16 @@
       ],
       "fundamentals": {
         "name": "CYBOZU",
-        "per": 14.844765,
+        "per": 14.850023,
         "forward_per": 40.304485,
         "pbr": 6.0039487,
         "dividend_yield": 1.99,
         "market_cap": 113324580864.0,
-        "eps": 169.42,
+        "eps": 169.36,
         "roe": 0.44367,
         "week52_high": 3390.0,
         "week52_low": 1948.0,
-        "avg_volume": 219090.0
+        "avg_volume": 218254.0
       },
       "signals": []
     },
@@ -8005,16 +8005,16 @@
       ],
       "fundamentals": {
         "name": "デクセリアルズ",
-        "per": 12.762282,
+        "per": 12.963805,
         "forward_per": 13.040068,
         "pbr": 2.8291652,
-        "dividend_yield": 3.16,
+        "dividend_yield": 3.21,
         "market_cap": 334605320192.0,
-        "eps": 156.32,
+        "eps": 153.89,
         "roe": 0.24595,
         "week52_high": 5228.0,
         "week52_low": 1794.5,
-        "avg_volume": 2289727.0
+        "avg_volume": 2272217.0
       },
       "signals": [
         {
@@ -8902,16 +8902,16 @@
       ],
       "fundamentals": {
         "name": "小田原エン",
-        "per": 6.8357825,
+        "per": 6.7838035,
         "forward_per": 13.510006,
         "pbr": 0.73543197,
-        "dividend_yield": 2.82,
+        "dividend_yield": 2.8,
         "market_cap": 14325480448.0,
-        "eps": 365.43,
+        "eps": 368.23,
         "roe": 0.11302,
         "week52_high": 2550.0,
         "week52_low": 1835.0,
-        "avg_volume": 21913.0
+        "avg_volume": 21961.0
       },
       "signals": []
     },
@@ -9795,13 +9795,13 @@
         "per": 33.919487,
         "forward_per": 26.873371,
         "pbr": 2.0273008,
-        "dividend_yield": 1.74,
+        "dividend_yield": 1.76,
         "market_cap": 653204520960.0,
         "eps": 66.82,
         "roe": 0.061890002,
         "week52_high": 3100.0,
         "week52_low": 1619.5,
-        "avg_volume": 2335944.0
+        "avg_volume": 2318462.0
       },
       "signals": [
         {
@@ -10692,13 +10692,13 @@
         "per": 21.243456,
         "forward_per": 7.4239535,
         "pbr": 6.614815,
-        "dividend_yield": 1.68,
+        "dividend_yield": 1.64,
         "market_cap": 1181667819520.0,
         "eps": 45.84,
         "roe": 0.3493,
         "week52_high": 1470.0,
         "week52_low": 818.8,
-        "avg_volume": 12562762.0
+        "avg_volume": 12535172.0
       },
       "signals": []
     },
@@ -11579,16 +11579,16 @@
       ],
       "fundamentals": {
         "name": "オープンアップG",
-        "per": 15.134382,
+        "per": 15.142164,
         "forward_per": 13.462669,
         "pbr": 2.2332337,
-        "dividend_yield": 4.84,
+        "dividend_yield": 4.85,
         "market_cap": 175102918656.0,
-        "eps": 136.18,
+        "eps": 136.11,
         "roe": 0.15155,
         "week52_high": 2106.0,
         "week52_low": 1706.0,
-        "avg_volume": 168522.0
+        "avg_volume": 167932.0
       },
       "signals": []
     },
@@ -12469,16 +12469,16 @@
       ],
       "fundamentals": {
         "name": "システナ",
-        "per": 15.801282,
+        "per": 15.547147,
         "forward_per": 19.563492,
         "pbr": 4.1421957,
-        "dividend_yield": 3.71,
+        "dividend_yield": 3.65,
         "market_cap": 174716944384.0,
-        "eps": 31.2,
+        "eps": 31.71,
         "roe": 0.28171,
         "week52_high": 528.0,
         "week52_low": 385.0,
-        "avg_volume": 1337031.0
+        "avg_volume": 1330000.0
       },
       "signals": []
     },
@@ -13359,16 +13359,16 @@
       ],
       "fundamentals": {
         "name": "ビーロット",
-        "per": 4.7988925,
+        "per": 4.7950206,
         "forward_per": null,
         "pbr": 1.0030888,
-        "dividend_yield": 6.42,
+        "dividend_yield": 6.41,
         "market_cap": 23507001344.0,
-        "eps": 260.06,
+        "eps": 260.27,
         "roe": 0.22599001,
         "week52_high": 1670.0,
         "week52_low": 1239.0,
-        "avg_volume": 111872.0
+        "avg_volume": 112830.0
       },
       "signals": []
     },
@@ -14258,7 +14258,7 @@
         "roe": 0.44546002,
         "week52_high": 1627.0,
         "week52_low": 946.0,
-        "avg_volume": 129609.0
+        "avg_volume": 127829.0
       },
       "signals": [
         {
@@ -15149,13 +15149,13 @@
         "per": 13.189699,
         "forward_per": 11.71316,
         "pbr": 0.93295294,
-        "dividend_yield": 3.86,
+        "dividend_yield": 3.87,
         "market_cap": 790243835904.0,
         "eps": 196.1,
         "roe": 0.083459996,
         "week52_high": 3086.0,
         "week52_low": 2216.5,
-        "avg_volume": 1303134.0
+        "avg_volume": 1294753.0
       },
       "signals": [
         {
@@ -16046,13 +16046,13 @@
         "per": 20.598423,
         "forward_per": 16.953264,
         "pbr": 2.2492788,
-        "dividend_yield": 2.07,
+        "dividend_yield": 2.08,
         "market_cap": 10152808808448.0,
         "eps": 271.38,
         "roe": 0.11748999,
         "week52_high": 7930.0,
         "week52_low": 4812.0,
-        "avg_volume": 5941459.0
+        "avg_volume": 5891087.0
       },
       "signals": []
     },
@@ -16933,16 +16933,16 @@
       ],
       "fundamentals": {
         "name": "オービック",
-        "per": 37.18606,
+        "per": 37.18803,
         "forward_per": 43.950756,
         "pbr": 5.8023314,
-        "dividend_yield": 1.55,
+        "dividend_yield": 1.51,
         "market_cap": 2999459512320.0,
-        "eps": 189.13,
+        "eps": 189.12,
         "roe": 0.16341999,
         "week52_high": 7080.0,
         "week52_low": 3643.0,
-        "avg_volume": 1774057.0
+        "avg_volume": 1771350.0
       },
       "signals": []
     },
@@ -17828,11 +17828,11 @@
         "pbr": 1.7220843,
         "dividend_yield": 0.0,
         "market_cap": 1309191307264.0,
-        "eps": -47.06,
+        "eps": -46.09,
         "roe": -0.02728,
         "week52_high": 1026.0,
         "week52_low": 500.1,
-        "avg_volume": 21410759.0
+        "avg_volume": 21265825.0
       },
       "signals": []
     },
@@ -18713,16 +18713,16 @@
       ],
       "fundamentals": {
         "name": "オハラ",
-        "per": 34.234234,
+        "per": 34.575108,
         "forward_per": 24.53106,
         "pbr": 0.8710753,
-        "dividend_yield": 5.01,
+        "dividend_yield": 5.06,
         "market_cap": 47801147392.0,
-        "eps": 58.83,
+        "eps": 58.25,
         "roe": 0.04399,
         "week52_high": 2286.0,
         "week52_low": 1026.0,
-        "avg_volume": 134849.0
+        "avg_volume": 135409.0
       },
       "signals": []
     },
@@ -19606,13 +19606,13 @@
         "per": 7.0656166,
         "forward_per": 12.698113,
         "pbr": 1.0069755,
-        "dividend_yield": 3.26,
+        "dividend_yield": 3.27,
         "market_cap": 19184347136.0,
         "eps": 95.25,
         "roe": 0.15384,
         "week52_high": 1253.0,
         "week52_low": 570.0,
-        "avg_volume": 135336.0
+        "avg_volume": 136132.0
       },
       "signals": []
     },
@@ -20496,13 +20496,13 @@
         "per": 23.785091,
         "forward_per": 18.844032,
         "pbr": 0.8844322,
-        "dividend_yield": 3.19,
+        "dividend_yield": 3.17,
         "market_cap": 374456221696.0,
         "eps": 84.78,
         "roe": 0.03918,
         "week52_high": 2395.5,
         "week52_low": 1764.5,
-        "avg_volume": 1907324.0
+        "avg_volume": 1893888.0
       },
       "signals": []
     },
@@ -21383,16 +21383,16 @@
       ],
       "fundamentals": {
         "name": "鈴木",
-        "per": 11.497948,
+        "per": 11.53419,
         "forward_per": 16.246216,
         "pbr": 1.2980924,
-        "dividend_yield": 3.59,
+        "dividend_yield": 3.6,
         "market_cap": 46236758016.0,
-        "eps": 280.05,
+        "eps": 279.17,
         "roe": 0.1387,
         "week52_high": 3625.0,
         "week52_low": 2315.0,
-        "avg_volume": 80768.0
+        "avg_volume": 80156.0
       },
       "signals": [
         {
@@ -22283,13 +22283,13 @@
         "per": 16.562685,
         "forward_per": 7.4832215,
         "pbr": 0.5983246,
-        "dividend_yield": 4.69,
+        "dividend_yield": 4.75,
         "market_cap": 36911243264.0,
         "eps": 67.32,
         "roe": 0.03604,
         "week52_high": 1626.0,
         "week52_low": 957.0,
-        "avg_volume": 272881.0
+        "avg_volume": 272009.0
       },
       "signals": []
     },
@@ -23173,13 +23173,13 @@
         "per": 24.033047,
         "forward_per": null,
         "pbr": 0.8748846,
-        "dividend_yield": 3.25,
+        "dividend_yield": 3.28,
         "market_cap": 15853143040.0,
         "eps": 26.63,
         "roe": 0.03918,
         "week52_high": 1012.0,
         "week52_low": 600.0,
-        "avg_volume": 36726.0
+        "avg_volume": 36840.0
       },
       "signals": []
     },
@@ -24060,16 +24060,16 @@
       ],
       "fundamentals": {
         "name": "アドバンテス",
-        "per": 34.533085,
+        "per": 34.533524,
         "forward_per": 114.45758,
         "pbr": 17.154606,
         "dividend_yield": 0.36,
         "market_cap": 19520408256512.0,
-        "eps": 787.94,
+        "eps": 787.93,
         "roe": 0.65352,
         "week52_high": 41990.0,
         "week52_low": 19635.0,
-        "avg_volume": 19430049.0
+        "avg_volume": 19309445.0
       },
       "signals": [
         {
@@ -24966,7 +24966,7 @@
         "roe": -0.18357,
         "week52_high": 6099.0,
         "week52_low": 2220.0,
-        "avg_volume": 4445272.0
+        "avg_volume": 4397222.0
       },
       "signals": []
     },
@@ -25847,16 +25847,16 @@
       ],
       "fundamentals": {
         "name": "トヨタ自",
-        "per": 10.508474,
+        "per": 10.296957,
         "forward_per": 11.186849,
         "pbr": 1.1408036,
-        "dividend_yield": 2.81,
+        "dividend_yield": 2.76,
         "market_cap": 42555215446016.0,
-        "eps": 345.15,
+        "eps": 352.24,
         "roe": 0.115839995,
         "week52_high": 4000.0,
         "week52_low": 2686.0,
-        "avg_volume": 22886895.0
+        "avg_volume": 22768729.0
       },
       "signals": []
     },
@@ -26737,16 +26737,16 @@
       ],
       "fundamentals": {
         "name": "ピジョン",
-        "per": 25.422062,
+        "per": 25.2498,
         "forward_per": 30.718178,
         "pbr": 3.1671374,
-        "dividend_yield": 3.48,
+        "dividend_yield": 3.46,
         "market_cap": 262615990272.0,
-        "eps": 86.48,
+        "eps": 87.07,
         "roe": 0.12810001,
         "week52_high": 2478.5,
         "week52_low": 1567.0,
-        "avg_volume": 907914.0
+        "avg_volume": 901848.0
       },
       "signals": []
     },
@@ -27630,13 +27630,13 @@
         "per": 10.738683,
         "forward_per": 10.242376,
         "pbr": 2.320213,
-        "dividend_yield": 6.03,
+        "dividend_yield": 5.94,
         "market_cap": 28372916224.0,
         "eps": 109.79,
         "roe": 0.14829999,
         "week52_high": 1612.0,
         "week52_low": 1118.0,
-        "avg_volume": 83239.0
+        "avg_volume": 84640.0
       },
       "signals": []
     }
