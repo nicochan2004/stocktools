@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:45:55.716583+00:00",
+  "generated_at": "2027-01-01T13:19:50.677961+00:00",
   "stocks": [
     {
       "code": "9107",
@@ -887,7 +887,7 @@
         "roe": 0.109680004,
         "week52_high": 3610.0,
         "week52_low": 2158.0,
-        "avg_volume": 3259332.0
+        "avg_volume": 3248747.0
       },
       "signals": [
         {
@@ -1784,7 +1784,7 @@
         "roe": 0.09751,
         "week52_high": 187.9,
         "week52_low": 142.6,
-        "avg_volume": 186585762.0
+        "avg_volume": 185718977.0
       },
       "signals": []
     },
@@ -2674,7 +2674,7 @@
         "roe": 0.14992,
         "week52_high": 258.8,
         "week52_low": 202.6,
-        "avg_volume": 76680316.0
+        "avg_volume": 76606949.0
       },
       "signals": []
     },
@@ -3564,7 +3564,7 @@
         "roe": 0.09764,
         "week52_high": 9074.0,
         "week52_low": 2652.0,
-        "avg_volume": 73654374.0
+        "avg_volume": 73841075.0
       },
       "signals": []
     },
@@ -4454,7 +4454,7 @@
         "roe": 0.17528999,
         "week52_high": 1688.0,
         "week52_low": 1255.0,
-        "avg_volume": 15535.0
+        "avg_volume": 15481.0
       },
       "signals": []
     },
@@ -5344,7 +5344,7 @@
         "roe": 0.08315,
         "week52_high": 2730.0,
         "week52_low": 2011.0,
-        "avg_volume": 31779.0
+        "avg_volume": 31972.0
       },
       "signals": []
     },
@@ -6234,7 +6234,7 @@
         "roe": 0.22559,
         "week52_high": 10650.0,
         "week52_low": 6280.0,
-        "avg_volume": 171817.0
+        "avg_volume": 171568.0
       },
       "signals": []
     },
@@ -7124,7 +7124,7 @@
         "roe": 0.44367,
         "week52_high": 3390.0,
         "week52_low": 1948.0,
-        "avg_volume": 218254.0
+        "avg_volume": 218644.0
       },
       "signals": []
     },
@@ -8014,7 +8014,7 @@
         "roe": 0.24595,
         "week52_high": 5228.0,
         "week52_low": 1794.5,
-        "avg_volume": 2272217.0
+        "avg_volume": 2270224.0
       },
       "signals": [
         {
@@ -8911,7 +8911,7 @@
         "roe": 0.11302,
         "week52_high": 2550.0,
         "week52_low": 1835.0,
-        "avg_volume": 21961.0
+        "avg_volume": 22224.0
       },
       "signals": []
     },
@@ -9801,7 +9801,7 @@
         "roe": 0.061890002,
         "week52_high": 3100.0,
         "week52_low": 1619.5,
-        "avg_volume": 2318462.0
+        "avg_volume": 2307831.0
       },
       "signals": [
         {
@@ -10698,7 +10698,7 @@
         "roe": 0.3493,
         "week52_high": 1470.0,
         "week52_low": 818.8,
-        "avg_volume": 12535172.0
+        "avg_volume": 12564114.0
       },
       "signals": []
     },
@@ -11579,16 +11579,16 @@
       ],
       "fundamentals": {
         "name": "オープンアップG",
-        "per": 15.142164,
+        "per": 15.208087,
         "forward_per": 13.462669,
         "pbr": 2.2332337,
         "dividend_yield": 4.85,
         "market_cap": 175102918656.0,
-        "eps": 136.11,
+        "eps": 135.52,
         "roe": 0.15155,
         "week52_high": 2106.0,
         "week52_low": 1706.0,
-        "avg_volume": 167932.0
+        "avg_volume": 167437.0
       },
       "signals": []
     },
@@ -12478,7 +12478,7 @@
         "roe": 0.28171,
         "week52_high": 528.0,
         "week52_low": 385.0,
-        "avg_volume": 1330000.0
+        "avg_volume": 1337996.0
       },
       "signals": []
     },
@@ -13368,7 +13368,7 @@
         "roe": 0.22599001,
         "week52_high": 1670.0,
         "week52_low": 1239.0,
-        "avg_volume": 112830.0
+        "avg_volume": 113940.0
       },
       "signals": []
     },
@@ -14258,7 +14258,7 @@
         "roe": 0.44546002,
         "week52_high": 1627.0,
         "week52_low": 946.0,
-        "avg_volume": 127829.0
+        "avg_volume": 127095.0
       },
       "signals": [
         {
@@ -15155,7 +15155,7 @@
         "roe": 0.083459996,
         "week52_high": 3086.0,
         "week52_low": 2216.5,
-        "avg_volume": 1294753.0
+        "avg_volume": 1295808.0
       },
       "signals": [
         {
@@ -16052,7 +16052,7 @@
         "roe": 0.11748999,
         "week52_high": 7930.0,
         "week52_low": 4812.0,
-        "avg_volume": 5891087.0
+        "avg_volume": 5869839.0
       },
       "signals": []
     },
@@ -16942,7 +16942,7 @@
         "roe": 0.16341999,
         "week52_high": 7080.0,
         "week52_low": 3643.0,
-        "avg_volume": 1771350.0
+        "avg_volume": 1779437.0
       },
       "signals": []
     },
@@ -17832,7 +17832,7 @@
         "roe": -0.02728,
         "week52_high": 1026.0,
         "week52_low": 500.1,
-        "avg_volume": 21265825.0
+        "avg_volume": 21266152.0
       },
       "signals": []
     },
@@ -18722,7 +18722,7 @@
         "roe": 0.04399,
         "week52_high": 2286.0,
         "week52_low": 1026.0,
-        "avg_volume": 135409.0
+        "avg_volume": 136365.0
       },
       "signals": []
     },
@@ -19612,7 +19612,7 @@
         "roe": 0.15384,
         "week52_high": 1253.0,
         "week52_low": 570.0,
-        "avg_volume": 136132.0
+        "avg_volume": 136147.0
       },
       "signals": []
     },
@@ -20502,7 +20502,7 @@
         "roe": 0.03918,
         "week52_high": 2395.5,
         "week52_low": 1764.5,
-        "avg_volume": 1893888.0
+        "avg_volume": 1901324.0
       },
       "signals": []
     },
@@ -21383,16 +21383,16 @@
       ],
       "fundamentals": {
         "name": "鈴木",
-        "per": 11.53419,
+        "per": 11.497948,
         "forward_per": 16.246216,
         "pbr": 1.2980924,
         "dividend_yield": 3.6,
         "market_cap": 46236758016.0,
-        "eps": 279.17,
+        "eps": 280.05,
         "roe": 0.1387,
         "week52_high": 3625.0,
         "week52_low": 2315.0,
-        "avg_volume": 80156.0
+        "avg_volume": 79783.0
       },
       "signals": [
         {
@@ -22289,7 +22289,7 @@
         "roe": 0.03604,
         "week52_high": 1626.0,
         "week52_low": 957.0,
-        "avg_volume": 272009.0
+        "avg_volume": 273159.0
       },
       "signals": []
     },
@@ -23179,7 +23179,7 @@
         "roe": 0.03918,
         "week52_high": 1012.0,
         "week52_low": 600.0,
-        "avg_volume": 36840.0
+        "avg_volume": 36690.0
       },
       "signals": []
     },
@@ -24060,16 +24060,16 @@
       ],
       "fundamentals": {
         "name": "アドバンテス",
-        "per": 34.533524,
+        "per": 34.533962,
         "forward_per": 114.45758,
         "pbr": 17.154606,
         "dividend_yield": 0.36,
         "market_cap": 19520408256512.0,
-        "eps": 787.93,
+        "eps": 787.92,
         "roe": 0.65352,
         "week52_high": 41990.0,
         "week52_low": 19635.0,
-        "avg_volume": 19309445.0
+        "avg_volume": 19378340.0
       },
       "signals": [
         {
@@ -24966,7 +24966,7 @@
         "roe": -0.18357,
         "week52_high": 6099.0,
         "week52_low": 2220.0,
-        "avg_volume": 4397222.0
+        "avg_volume": 4416583.0
       },
       "signals": []
     },
@@ -25856,7 +25856,7 @@
         "roe": 0.115839995,
         "week52_high": 4000.0,
         "week52_low": 2686.0,
-        "avg_volume": 22768729.0
+        "avg_volume": 22700385.0
       },
       "signals": []
     },
@@ -26746,7 +26746,7 @@
         "roe": 0.12810001,
         "week52_high": 2478.5,
         "week52_low": 1567.0,
-        "avg_volume": 901848.0
+        "avg_volume": 904429.0
       },
       "signals": []
     },
@@ -27636,7 +27636,7 @@
         "roe": 0.14829999,
         "week52_high": 1612.0,
         "week52_low": 1118.0,
-        "avg_volume": 84640.0
+        "avg_volume": 85196.0
       },
       "signals": []
     }
